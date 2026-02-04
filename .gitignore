@@ -1,0 +1,61 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.cache
+*.dll
+*.exe
+*.pdb
+*.userprefs
+.vscode/
+
+## Test Results
+TestResults/
+*.trx
+coverage.*
+
+## Build artifacts
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## Visual Studio
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+*.sln.iml
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Logs
+*.log
+
+## Azure DevOps
+.azure/
+
+## Helm
+*.tgz
+charts/
+
+## Kubernetes
+secrets.yaml
+*.enc
